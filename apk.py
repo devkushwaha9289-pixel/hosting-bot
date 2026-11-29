@@ -10,7 +10,7 @@ from telegram.ext import (
     Application, CommandHandler, ContextTypes, MessageHandler, filters,
 )
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "YAHAN_APNA_TOKEN_DALO")  # @BotFather se milega
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9270360710:AAEWlpojiDXbA25ixVNWQhAsSMbHr6T9zlA")  # @BotFather se milega
 BUILD_TIMEOUT = 15 * 60  # 15 minute
 MAX_ZIP_MB = 20          # Bot API download limit ~20MB
 
