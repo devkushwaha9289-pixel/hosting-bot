@@ -46,10 +46,10 @@ def keep_alive():
 
 # --- Configuration FROM .env FILE ---
 TOKEN = os.getenv('TOKEN', '8036388144:AAHObO1SWJgmV5RdWgFt9LG5rz_BW2DaMHY')
-OWNER_ID = int(os.getenv('OWNER_ID', 6698156001))
-ADMIN_ID = int(os.getenv('ADMIN_ID', 6698156001))
-YOUR_USERNAME = os.getenv('YOUR_USERNAME', '@Z4X_Silent_Boy')
-UPDATE_CHANNEL = os.getenv('UPDATE_CHANNEL', '@VILLAGEE_SMS_UPDATEs')
+OWNER_ID = int(os.getenv('OWNER_ID', 7974890374))
+ADMIN_ID = int(os.getenv('ADMIN_ID', 7974890374))
+YOUR_USERNAME = os.getenv('YOUR_USERNAME', '@WFX_JAISSU')
+UPDATE_CHANNEL = os.getenv('UPDATE_CHANNEL', '@WFX_JAISSU')
 
 # Limits from .env or defaults
 FREE_USER_LIMIT = int(os.getenv('FREE_USER_LIMIT', 1))
